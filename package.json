@@ -47,7 +47,7 @@
         "jsonwebtoken": "8.2.1",
         "memcache": "1.1.0",
         "minio": "7.0.15",
-        "moment": "2.22.2",
+        "moment": "2.29.4",
         "ms": "2.1.2",
         "multer": "1.4.3",
         "mysql2": "3.4.1",
