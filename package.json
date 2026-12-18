@@ -44,7 +44,7 @@
         "express-jwt": "5.3.3",
         "express-rate-limit": "6.7.1",
         "express-slow-down": "2.0.0",
-        "jsonwebtoken": "8.2.1",
+        "jsonwebtoken": "9.0.0",
         "memcache": "1.1.0",
         "minio": "7.0.15",
         "moment": "2.22.2",
