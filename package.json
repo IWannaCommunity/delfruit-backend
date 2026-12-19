@@ -30,7 +30,7 @@
         "@types/express-jwt": "0.0.42",
         "@types/jsonwebtoken": "8.3.2",
         "@types/minio": "7.0.5",
-        "@types/ms": "0.7.31",
+        "@types/ms": "0.7.32",
         "@types/nodemailer": "6.4.0",
         "@types/semver": "7.5.1",
         "@types/swagger-jsdoc": "0.0.2",
