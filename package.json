@@ -87,7 +87,7 @@
         "eslint-plugin-prettier": "4.2.1",
         "form-data": "2.5.0",
         "jest": "28.0.0",
-        "jest-jasmine2": "28.0.0",
+        "jest-jasmine2": "28.0.1",
         "jest-junit": "16.0.0",
         "moniker": "0.1.2",
         "node-notifier": "8.0.1",
